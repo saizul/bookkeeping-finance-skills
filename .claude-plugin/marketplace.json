@@ -1,0 +1,39 @@
+{
+  "name": "bookkeeping-finance-skills",
+  "description": "Agent Skills for small-business bookkeeping: categorize bank and bKash statements, monthly P&L and cash flow, invoice aging and payment reminders, receipt extraction to CSV, Bangladesh VAT/tax prep checklist and ledger reconciliation.",
+  "owner": {
+    "name": "Saizul Amin",
+    "url": "https://saizul.com/"
+  },
+  "plugins": [
+    {
+      "name": "bookkeeping-finance-skills",
+      "source": "./",
+      "description": "Agent Skills that give Claude Code and Codex a repeatable small-business bookkeeping routine: categorize bank, bKash and Nagad statement CSVs (Bangla digits, Tk/Taka, day-first dates), build a monthly P&L and cash-flow summary, age unpaid invoices and draft friendly, firm and final payment reminders in English and Bangla, extract receipt text to CSV, prepare a Bangladesh VAT and income tax checklist (TIN, BIN, Mushak 6.3 and 9.1, TDS/VDS), and reconcile two ledgers. Offline, standard-library scripts. Not tax, accounting or financial advice.",
+      "category": "productivity",
+      "tags": [
+        "bookkeeping",
+        "accounting",
+        "finance",
+        "small-business",
+        "agent-skills",
+        "claude-code",
+        "codex",
+        "bkash",
+        "nagad",
+        "invoices",
+        "reconciliation",
+        "vat",
+        "bangladesh"
+      ],
+      "skills": [
+        "./skills/bookkeeping-categorize-statement",
+        "./skills/bookkeeping-monthly-pnl",
+        "./skills/bookkeeping-invoice-reminders",
+        "./skills/bookkeeping-receipt-extraction",
+        "./skills/bookkeeping-bd-vat-tax-prep",
+        "./skills/bookkeeping-reconcile-ledgers"
+      ]
+    }
+  ]
+}

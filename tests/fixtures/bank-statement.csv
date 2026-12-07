@@ -1,0 +1,17 @@
+Example Bank PLC - Statement of Account
+Account No: 9990001112223334
+Period: 01/01/2026 to 28/02/2026
+
+Txn Date,Particulars,Cheque No,Withdrawal (BDT),Deposit (BDT),Balance (BDT)
+,Opening Balance,,,,"1,00,000.00"
+02/01/2026,NPSB transfer from Acme Example Ltd invoice INV-1001,,,"50,000.00","1,50,000.00"
+05/01/2026,DESCO prepaid meter 12345678901,,"2,000.00",,"1,48,000.00"
+10/01/2026,Office rent January,1234567,"25,000.00",,"1,23,000.00"
+15/01/2026,SMS alert charge,,57.50,,"1,22,942.50"
+20/01/2026,ATM cash withdrawal card 4111111111111111,,"10,000.00",,"1,12,942.50"
+28/01/2026,Payroll January staff,,"30,000.00",,"82,942.50"
+03/02/2026,NPSB transfer from Beta Example Traders INV-1002,,,"40,000.00","1,22,942.50"
+07/02/2026,Grameenphone postpaid bill,,"1,500.00",,"1,21,442.50"
+12/02/2026,Mystery vendor XYZ,,"3,000.00",,"1,18,442.50"
+25/02/2026,VAT deposit e-challan,,"4,500.00",,"1,13,942.50"
+,Closing Balance,,,,"1,13,942.50"

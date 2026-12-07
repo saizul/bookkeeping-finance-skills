@@ -1,0 +1,7 @@
+Example Cloud Inc.
+Receipt #2026-0315
+Date paid: March 15, 2026
+Pro plan (monthly)        $20.00
+Tax                        $0.00
+Amount paid               $20.00
+Visa ending 4242
