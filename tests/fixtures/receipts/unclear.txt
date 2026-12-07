@@ -1,0 +1,3 @@
+Thank you for shopping
+item a 300
+item b 1200

@@ -1,0 +1,7 @@
+Invoice Date,Invoice No,Customer,Amount,Reference
+2026-03-01,S-001,Example Customer A,1500.00,BKX1000001
+2026-03-03,S-002,Example Customer B,2000.00,
+2026-03-05,S-003,Example Customer C,750.00,
+2026-03-01,S-004,Example Customer D,1200.00,
+2026-03-20,S-005,Example Customer E,1000.00,
+2026-03-25,S-006,Example Customer F,3000.00,

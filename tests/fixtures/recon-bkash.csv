@@ -1,0 +1,8 @@
+Date,Trx ID,Transaction Type,Amount,Balance
+01/03/2026,BKX1000001,Received Money,"1,500.00","1,500.00"
+02/03/2026,BKX1000002,Received Money,"2,000.00","3,500.00"
+05/03/2026,BKX1000003,Received Money,750.00,"4,250.00"
+09/03/2026,BKX1000004,Received Money,"1,200.00","5,450.00"
+20/03/2026,BKX1000005,Received Money,990.00,"6,440.00"
+21/03/2026,BKX1000006,Received Money,500.00,"6,940.00"
+21/03/2026,BKX1000006,Received Money,500.00,"7,440.00"

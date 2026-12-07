@@ -1,0 +1,15 @@
+EXAMPLE SUPER SHOP LTD
+House 1, Road 2, Example Area, Dhaka
+BIN: 000000000-0101
+Mushak-6.3 Tax Invoice
+Invoice No: ESS-2026-00042
+Date: 14/03/2026  05:42 PM
+
+Item              Qty   Price
+Rice 5kg           1    450.00
+Cooking oil 1L     2    380.00
+Sub Total               830.00
+VAT 15%                 124.50
+Grand Total        Tk   954.50
+Paid by bKash
+Thank you
